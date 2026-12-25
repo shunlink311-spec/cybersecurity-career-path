@@ -1,6 +1,6 @@
 ![ROADMAP](allv1.png)
 
-# UPDATE: We've expanded our repository with complete career paths, essential skills training, and a ton of practical utilities and materials named [Career Coach](https://career.hadess.io) ; all available for free! Whether you're just starting out or looking to level up, enroll in any career path at no cost, keep progressing, and fuel your professional growth with these comprehensive tools designed to help you succeed. Check out our app for seamless access and personalized guidance! [Career Coach](https://career.hadess.io) [![Career Coach](https://img.shields.io/badge/CLICK%20ME-8A2BE2)](https://career.hadess.io)
+# UPDATE: We've expanded our repository with complete career paths, essential skills training, and a ton of practical utilities and materials named [Career Coach](https://career.hadess.io) ; all available for free! Whether you're just starting out or looking to level up, enroll in any career path at no cost, keep progressing, and fuel your professional growth with these comprehensive tools designed to help you succeed. Check out our app for seamless access and personalized guidance! [Career Coach](https://career.hadess.io) [![Career  Coach](https://img.shields.io/badge/CLICK%20ME-8A2BE2)](https://career.hadess.io)
 
 
 
