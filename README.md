@@ -4,7 +4,7 @@
 
 
 
-Cybersecurity Career Path ⬆️
+Cybersecurity Career Path ⬆️ 
 
 ⚠️ Not Include Responsibilities
 
